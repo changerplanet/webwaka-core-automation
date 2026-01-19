@@ -1,0 +1,16 @@
+{
+  "moduleId": "webwaka-core-automation",
+  "version": "0.0.0",
+  "class": "core",
+  "name": "Automation Core",
+  "description": "Automation & Intelligence - Workflow automation services",
+  "repository": "https://github.com/changerplanet/webwaka-core-automation",
+  "author": "WebWaka Team",
+  "license": "TBD",
+  "capabilities": [],
+  "dependencies": [],
+  "exports": {
+    "types": "./dist/index.d.ts",
+    "main": "./dist/index.js"
+  }
+}
